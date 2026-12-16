@@ -15,7 +15,7 @@ Some of the things I have been working on:
 
 💬 Ask me about JavaScripting, Wika, R, and Python for remote sensing and geospatial analysis!
 
-📫 Drop a message or send me an email at uokonkw@siue.edu
+📫 Drop a message or send me an email at uuokonkwo@ncat.edu
 
 <!---
 UgochukwuUdonna/UgochukwuUdonna is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
