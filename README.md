@@ -2,18 +2,18 @@ Hi there!✨
 
 Welcome to my GitHub page.🫱🏾‍🫲🏾
 
-My name is Ugochukwu (Ugo), and I'm a Computer Management Information Systems Master's Candidate, having previously pursued a Geography and GIS Master's Degree from Southern Illinois University, Edwardsville, where I studied remote sensing, data analytics, and GIS. My research and academic work range from change detection, image classification, ecology/ecosystem modeling, land change science, database management, big-data analytics, AI (ML & DL), and beyond.
+My name is Ugochukwu, and I'm a Ph.D. Candidate at North Carolina A&T State University, having previously pursued a Master's of Science in Computer Management Information Systems, alongside a Geography and GIS Master's Degree from Southern Illinois University, Edwardsville, where I studied information technology, remote sensing, data analytics, and GIS. My research and academic work range from change detection, image classification, data modeling, database management, big-data analytics, AI (ML & DL), and beyond.
 
 Some of the things I have been working on:
 
 
-💻 I’m currently working on applying remote sensing technology and algorithms to understand ecological events and conservation issues across the United States.
+💻 I’m currently applying remote sensing technology, models, and algorithms to solve emergency response issues across the United States.
 
-⚡ Also working on building Machine Learning models for real-time data collection and mapping of natural disasters in conservation areas.
+⚡ Also working on training/building machine learning models for real-time data collection and mapping of natural disasters.
 
-🛰 Previous research in Change Detection of the Amazon Basin and Animal Biodiversity.
+🛰 Previous projects are in the development of GeoAI-enabled firefighting robots.
 
-💬 Ask me about JavaScripting, Wika, R, and Python for remote sensing and geospatial analysis!
+💬 Ask me about JavaScript, Wika, R, and Python for remote sensing and geospatial models!
 
 📫 Drop a message or send me an email at uuokonkwo@ncat.edu
 
